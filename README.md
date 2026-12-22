@@ -1,22 +1,15 @@
 <img src="assets/header.svg" width="100%" alt="japreyz, Java developer at RebelOG" />
 
-I write the code behind [**RebelOG**](https://rebelog.it), an Italian Minecraft network built around competitive Factions. Most of it is Java running on 1.8 servers, where a slow line of code turns into lag that every player can feel.
+I'm a Java developer from Italy. I make plugins for Minecraft servers and I work on [**RebelOG**](https://rebelog.it).
 
-### What I work on
+### What I'm good at
 
-I'm a Java developer for Minecraft servers, from the proxy down to the server software itself. I work on legacy 1.8.8 and on the latest versions.
-
-| Area | What I build |
-|:--|:--|
-| **Velocity** | Network plugins: staff chat, friends, reports, private messages, blacklists and command control for each server |
-| **Paper** | Modular plugins for current versions: shops, auctions, trades, crates, kits, warps and stats |
-| **Folia** | The same plugins made safe for regionised threading, where each part of the world ticks on its own thread |
-| **Spigot 1.8.8** | Factions and PvP: KOTH, bounties, combat tag, economy, inventory rollbacks and leaderboards |
-| **World tools** | Stackers, chunk loaders, chunk busters and custom tools, built on open-source projects |
-| **Server software** | A custom 1.8.8 server fork, tuned for Factions |
-| **Packets and GUIs** | Menus, scoreboards and in-world panels that only one player can see |
-| **Data** | MySQL and SQLite with connection pooling and caching, always off the main thread |
-| **Servers** | Linux machines, Docker, Nginx, backups and automatic restarts |
+- **Java**
+- **Plugins** for Velocity, Paper, Folia and Spigot
+- **Minecraft versions** from 1.8.8 to the latest
+- **Performance** and lag fixing
+- **Databases** with MySQL and SQLite
+- **Server management** on Linux
 
 ### Stack
 
